@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "xiao_lm20a_pmic_thread"
+		},
+		{
+			"path": "xiao_l15_adc"
+		},
+		{
+			"path": "xiao_lm20a_pmic"
+		},
+		{
+			"path": "xiao_l15_adc_thread"
+		},
+		{
+			"path": "nrf54l15dk_thread_receiver"
+		}
+	],
+	"settings": {
+		"nrf-connect.applications": []
+	}
+}
