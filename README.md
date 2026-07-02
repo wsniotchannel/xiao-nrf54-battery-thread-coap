@@ -19,6 +19,20 @@ The examples use:
 * LiPo battery
 * USB cable / debugger
 
+## Hardware Links
+
+- Seeed Studio XIAO nRF54LM20A Sense:  
+  https://www.seeedstudio.com/Seeed-Studio-XIAO-nRF54LM20A-Sense-p-6840.html
+
+- Seeed Studio XIAO nRF54L15 Sense:  
+  https://www.seeedstudio.com/XIAO-nRF54L15-Sense-p-6494.html
+
+- Seeed Studio XIAO nRF54L15:  
+  https://www.seeedstudio.com/XIAO-nRF54L15-p-6493.html
+
+- Nordic nRF54L15 DK:  
+  https://www.nordicsemi.com/Products/Development-hardware/nRF54L15-DK
+
 ## Software
 
 Tested with:
